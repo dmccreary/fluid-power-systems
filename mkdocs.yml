@@ -36,10 +36,12 @@ nav:
     - MicroSims: prompts/06-microsims.md
     - Chapter Prompt: prompts/07-chapter-prompt.md
     - Pascal's Law: prompts/08-pascals-law.md
+    - Image Creation Prompt: prompts/image-cover-creator.md
   
   - MicroSims:
     - Introduction: sims/index.md
     - Learning Graph: sims/learning-graph/index.md
+    - Graph Viewer: sims/graph-viewer/index.md
     - Pascal's Law: sims/pascals-law/index.md
   - Glossary: glossary.md
   - How We Built This Site: how-we-built-this-site.md
@@ -74,6 +76,10 @@ theme:
 plugins:
   - search
   - social
+
+hooks:
+  - plugins/social_override.py
+
 markdown_extensions:
   - admonition
   - pymdownx.details
