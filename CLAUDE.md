@@ -16,10 +16,14 @@ mkdocs serve
 
 # Build static site to 'site/' directory
 mkdocs build
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
 ```
+
+This site also builds with [Zensical](https://github.com/zensical/zensical)
+(`zensical build`/`zensical serve`, from a separate `zensical` conda env --
+its `pymdown-extensions` requirement conflicts with mkdocs-material's pin).
+Deployment is automatic via GitHub Actions (`.github/workflows/docs.yml`,
+running `zensical build`) on every push to `main` -- there is no manual
+`mkdocs gh-deploy` step anymore.
 
 ## Environment Setup
 

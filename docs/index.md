@@ -1,13 +1,15 @@
 ---
 title: Fluid Power Systems
 description: Intelligent textbook on fluid power systems for technicians, integrating AI, advanced controls, data collection, and software tools to optimize system efficiency and sustainability.
-image: img/cover.jpg
+image: img/cover.png
+social:
+    cards: false
 hide:
     - toc
 ---
 # Advanced Fluid Power Systems: AI, Controls, and Sustainable Design
 
-![](./img/cover.jpg)
+![](./img/cover.png)
 
 Welcome to the website for our course.
 

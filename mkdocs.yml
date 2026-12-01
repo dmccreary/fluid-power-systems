@@ -41,7 +41,6 @@ nav:
   - MicroSims:
     - Introduction: sims/index.md
     - Learning Graph: sims/learning-graph/index.md
-    - Graph Viewer: sims/graph-viewer/index.md
     - Pascal's Law: sims/pascals-law/index.md
   - Glossary: glossary.md
   - How We Built This Site: how-we-built-this-site.md
@@ -54,6 +53,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/icon.png
@@ -78,7 +79,7 @@ plugins:
   - social
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - admonition
