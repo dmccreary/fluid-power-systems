@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/fluid-power-systems/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Ffluid--power--systems-blue?logo=github)](https://github.com/dmccreary/fluid-power-systems)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
@@ -15,7 +16,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/fluid-power-syst
 
 ## Overview
 
-This is an interactive, AI-generated intelligent textbook on **Fluid Power Systems** designed for technicians working with HVAC, vacuum, compressed air, cooling water, dust collection, hydraulics, pumping, and fan systems. Built using MkDocs with the Material theme, the textbook integrates learning graphs, concept dependencies, interactive MicroSims (p5.js simulations), and AI-assisted content generation.
+This is an interactive, AI-generated intelligent textbook on **Fluid Power Systems** designed for technicians working with HVAC, vacuum, compressed air, cooling water, dust collection, hydraulics, pumping, and fan systems. Built using MkDocs with the Material theme (this project also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), the textbook integrates learning graphs, concept dependencies, interactive MicroSims (p5.js simulations), and AI-assisted content generation.
 
 The course equips technicians with skills to install, maintain, and optimize fluid power systems while leveraging artificial intelligence (AI), advanced controls, data collection, and software tools. Students progress through all six levels of Bloom's Taxonomy, developing cognitive skills from basic recall to complex creation of optimized systems.
 
@@ -50,7 +51,8 @@ This project uses MkDocs with the Material theme. Set up a conda environment:
 ```bash
 conda create -n mkdocs python=3
 conda activate mkdocs
-pip install mkdocs "mkdocs-material[imaging]"
+pip install mkdocs "mkdocs-material[imaging]"   # the established builder
+pip install zensical                            # the new one
 ```
 
 On macOS, for social card image generation:
@@ -66,12 +68,14 @@ Build the static site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
@@ -160,6 +164,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library for interactive simulations
 - **[vis-network](https://visjs.org/)** — Network visualization library for learning graphs
 - **[Python](https://www.python.org/)** — Data processing and CSV-to-JSON conversion
